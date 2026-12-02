@@ -1,16 +1,21 @@
-## Hi there 👋
+### Hey there! 🙋🏽
 
-<!--
-**krva15280/krva15280** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Krva**, a data and cloud enthusiast based in Hyderabad.
 
-Here are some ideas to get you started:
+I turn raw data into insights and build scalable pipelines in the cloud.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+If there's a messy dataset or a cloud architecture problem, chances are I'm already figuring out how to automate it.
+
+My main tech stack is **Python**, **SQL**, **AWS**, and **GCP**. My favourite tools are **Pandas**, **Apache Beam**, **BigQuery**, and **Jupyter Notebooks**.
+
+I've got a bunch of pinned projects below—feel free to explore my data pipelines and analytics work!
+
+I'm constantly building, experimenting, and pushing new code as I dive deeper into cloud data engineering.
+
+If you want to connect or collaborate on a project, feel free to reach out!
+
+**Fun Facts:**
+* Data exploration and visualisation are my favourite ways to spend a weekend
+* Always down for a good debugging session
+* Current focus: Cloud architecture & automated ETL pipelines
+* Hobbies: Coding, exploring new tech, and [add 1-2 personal hobbies here]
