@@ -1,6 +1,6 @@
 ### Hey there! 🙋🏽
 
-I'm **Krva**, a data and cloud enthusiast based in Hyderabad.
+I'm **Krva**, a data and cloud enthusiast.
 
 I turn raw data into insights and build scalable pipelines in the cloud.
 
